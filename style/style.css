@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section {
+    border: 3px solid black;
+    width: 25%;
+    height: 80vh;
+    margin: 5% auto;
+    border-radius: 10px;
+    padding: 2%;
+    background-color: black;
+}
+
+.display {
+    border: 3px solid gray;
+    border-radius: 5px;
+    padding: 7%;
+    background-color: gray;
+    color: white;
+    text-align: end;
+    width: 100%;
+}
+
+.buttonGroup {
+    display: grid;
+    margin-top: 35px;
+    grid-template-columns: auto auto auto auto;
+    gap: 5px;
+    justify-content: center;
+}
+
+.buttonGroup button {
+    height: 65px;
+    width: 65px;
+}
+
+#reset {
+    background-color: orange;
+}
